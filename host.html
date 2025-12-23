@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Host – Creando historia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="host">
+  <div class="host-container">
+    <h1 class="host-title">Creando la historia…</h1>
+
+    <p class="host-code">
+      Código de partida: <strong id="gameCode"></strong>
+    </p>
+
+    <div class="loader"></div>
+
+    <p class="host-text">
+      El mundo se está construyendo.<br />
+      Nada de lo que ocurra será casual.
+    </p>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    document.getElementById("gameCode").textContent = code;
+  </script>
+</body>
+</html>

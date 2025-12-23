@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>La verdad entre dos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="mobile">
+  <div class="container">
+    <h1 class="title">LA VERDAD<br>ENTRE DOS</h1>
+    <p class="subtitle">
+      Un juego narrativo de debate, confianza y decisiones ocultas.
+    </p>
+
+    <button class="main-btn" onclick="createGame()">Crear partida</button>
+    <button class="secondary-btn" onclick="joinGame()">Unirse a partida</button>
+  </div>
+
+  <!-- Firebase (Realtime Database - GRATIS) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyAQbVjsqauy4g7ZpwqQJK3_W4LA5cco3Ek",
+      authDomain: "xcapextreme.firebaseapp.com",
+      databaseURL: "https://xcapextreme-default-rtdb.europe-west1.firebasedatabase.app",
+      projectId: "xcapextreme",
+      storageBucket: "xcapextreme.appspot.com",
+      messagingSenderId: "860335438510",
+      appId: "1:860335438510:web:bdbaaf7f71effc2be14b3f"
+    };
+
+    // Inicializar Firebase
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.database();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
